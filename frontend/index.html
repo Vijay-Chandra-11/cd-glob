@@ -1,0 +1,131 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expression Optimizer & Evaluator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Expression Optimizer & Evaluator</h1>
+        
+        <div class="input-section">
+            <input type="text" id="expression" placeholder="Enter expression (e.g., a + 2 * 3 + a)" />
+            <button onclick="compile()">Compile & Optimize</button>
+        </div>
+
+        <div class="examples">
+            <strong>Examples:</strong>
+            <span onclick="setExample('a + 0')">a + 0</span>
+            <span onclick="setExample('b * 1')">b * 1</span>
+            <span onclick="setExample('x * 0')">x * 0</span>
+            <span onclick="setExample('2 + 3 * 4')">2 + 3 * 4</span>
+            <span onclick="setExample('a + b + a')">a + b + a (CSE)</span>
+        </div>
+
+        <div class="results">
+            <div class="section">
+                <h2>📝 Tokens</h2>
+                <div id="tokens" class="output"></div>
+            </div>
+
+            <div class="section">
+                <h2>🌳 Abstract Syntax Tree</h2>
+                <div id="ast" class="output"></div>
+            </div>
+
+            <div class="section full-width">
+                <h2>📊 DAG (Directed Acyclic Graph)</h2>
+                <div id="dag" style="height: 400px; border: 1px solid #ddd;"></div>
+            </div>
+
+            <div class="section">
+                <h2>⚡ Optimizations Applied</h2>
+                <div id="optimizations" class="output"></div>
+            </div>
+
+            <div class="section">
+                <h2>💻 Generated 3-Address Code</h2>
+                <div id="code" class="output code-block"></div>
+            </div>
+        </div>
+
+        <div id="error" class="error"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> -->
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expression Optimizer & Evaluator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Expression Optimizer & Evaluator</h1>
+        
+        <div class="input-section">
+            <input type="text" id="expression" placeholder="Enter expression (e.g., a + 2 * 3 + a)" />
+            <button onclick="compile()">Compile & Optimize</button>
+        </div>
+
+        <div class="examples">
+            <strong>Examples:</strong>
+            <span onclick="setExample('a + 0')">a + 0</span>
+            <span onclick="setExample('b * 1')">b * 1</span>
+            <span onclick="setExample('x * 0')">x * 0</span>
+            <span onclick="setExample('2 + 3 * 4')">2 + 3 * 4</span>
+            <span onclick="setExample('a + b + a')">a + b + a (CSE)</span>
+            <span onclick="setExample('(a + b) * (c - d)')">(a + b) * (c - d)</span>
+        </div>
+
+        <div class="results">
+            <div class="section">
+                <h2>📝 Tokens</h2>
+                <div id="tokens" class="output"></div>
+            </div>
+
+            <div class="section">
+                <h2>📄 AST (Text)</h2>
+                <div id="ast-text" class="output"></div>
+            </div>
+
+            <div class="section full-width">
+                <h2>🌳 Abstract Syntax Tree (Visual)</h2>
+                <div id="ast-tree" style="height: 400px; border: 1px solid #ddd;"></div>
+            </div>
+
+            <div class="section full-width">
+                <h2>📊 DAG (Directed Acyclic Graph)</h2>
+                <div id="dag" style="height: 400px; border: 1px solid #ddd;"></div>
+            </div>
+
+            <div class="section">
+                <h2>⚡ Optimizations Applied</h2>
+                <div id="optimizations" class="output"></div>
+            </div>
+
+            <div class="section">
+                <h2>💻 Generated 3-Address Code</h2>
+                <div id="code" class="output code-block"></div>
+            </div>
+        </div>
+
+        <div id="error" class="error"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
